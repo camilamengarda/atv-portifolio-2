@@ -2,7 +2,7 @@
 
 :root {
     --main-bg-color: #F5F5F5;
-    font-size: clamp(0.9375rem, 0.9119rem + 0.1136vw, 3rem);
+    font-size: clamp(0.9175rem, calc(0.8019rem + 0.7vw), 2.6rem);
     font-family: "Montserrat", sans-serif;
 }
 
@@ -47,7 +47,7 @@ header nav ul li a {
     display: block;
 }
 
-header nav ul li a.atual{
+header nav ul li a.atual {
     background-color: black;
     color: white;
 }
@@ -58,7 +58,7 @@ section.banner {
     display: grid;
     grid-template-columns: 1fr 1fr;
     margin: 4vw auto 0 auto;
-    width: 80vw;
+    width: 70vw;
     max-width: 1000px;
 }
 
@@ -79,45 +79,49 @@ section.posts {
     max-width: 1000px;
 }
 
-section.posts > ul {
+section.posts>ul {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 25px;
 }
 
-section.posts > ul > li {
+section.posts>ul>li {
     background-color: white;
     border-radius: 20px;
     border: 1px solid #e5e5e5;
     box-shadow: 1px 1px 4px rgb(172, 172, 172);
 }
 
-section.posts > ul > li h2 {
-    font-size: 2rem;
+section.posts>ul>li h2 {
+    font-size: 0.8rem;
     font-weight: bold;
     padding: 20px;
 }
 
 section.posts ul li img {
     padding: 0 20px 20px 20px;
+    max-width: 80%;
 }
 
-section.posts > ul > li p {
+section.posts>ul>li p {
     padding: 10px;
-    line-height: 2rem;
+    line-height: 1rem;
+    font-size: 0.8rem;
     color: #757575;
 }
 
-section.posts > ul > li ul {
+section.posts>ul>li ul {
     display: flex;
-    gap: 20px;
+    flex-wrap: wrap;
+    gap: 10px;
 }
 
-section.posts > ul > li ul li {
+section.posts>ul>li ul li {
     border-radius: 20px;
     padding: 10px;
     background-color: #F5F5F5;
     font-weight: bold;
+    font-size: 0.8rem;
     margin: 10px;
 }
 
@@ -132,5 +136,61 @@ footer {
     color: #7c7c7c;
     border: 1px solid #e5e5e5;
 }
+/*====================Pag connect====================*/
 
-/*====================Projects====================*/
+section.links ul {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    max-width: 1000px;
+    margin: 4vw auto 0 auto;
+}
+
+section.links ul li svg {
+    width: 2.5vw;
+}
+
+section.links ul li{
+    background-color: white;
+    border: 1px solid grey;
+    border-radius: 20px;
+    padding: 15px;
+}
+
+section.links ul li a {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9rem;
+}
+
+
+
+/*====================Responsividade====================*/
+
+@media only screen and (max-width: 600px) {
+
+    header nav ul {
+        gap: 10px;
+    }
+
+    header nav ul li a {
+        padding: 5px 10px;
+        font-size: 0.8rem;
+    }
+
+
+    section.banner {
+        display: block;
+    }
+
+    section.posts>ul {
+        display: block;
+    }
+
+    section.links ul {
+        display: block;
+        margin: 0 5vw;
+    }
+}
